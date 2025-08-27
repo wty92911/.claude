@@ -1,0 +1,11 @@
+/backups
+/hooks
+/ide
+/logs
+/plugins
+/projects
+/shell-snapshots
+/statsig
+/todos
+/.superclaude-metadata.json
+/settings.json
