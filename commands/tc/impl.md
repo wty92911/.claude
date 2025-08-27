@@ -21,9 +21,17 @@ Implement epic specifications with automated review and testing.
 
 ## Execution
 
-Based on the epic file, find out what agents are needed to implement the epic. If backend / rust, use @rust-backend-expert. If web frontend, use @ui-engineer. If macos app, use @macos-app-developer. Otherwise, use @general-purpose agent.
+Based on the epic file, find out what agents are needed to implement the epic.
+- If backend / rust, use @rust-backend-expert.
+- If web frontend, use @ui-engineer.
+- If macos app and using tauri, use @tauri-desktop-expert.
+- If iOS app and using tauri, use @tauri-ios-expert.
+- Otherwise, use @general-purpose agent.
 
 Code reviewer shall use @fullstack-code-reviewer.
+- If the code is not working as expected, fix the code and repeat the process.
+- Once the code is working as expected (e.g. for rust, `cargo clippy --all-features` and `cargo test --all-features` pass without any warnings/issues), commit the code to the repo.
+- Update the epic file to reflect the changes.
 
 1. find the right epic file under ./specs or ./specs/epics. Read it carefully.
 2. Think hard to form a plan for the implementation.
