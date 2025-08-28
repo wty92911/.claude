@@ -38,4 +38,4 @@ Code reviewer shall use @fullstack-code-reviewer.
 3. Implement based on the plan using the right coding agents. Write sufficient unit/integration tests accordingly.
 4. Review the code with @fullstack-code-reviewer. If the code is not working as expected, fix the code and repeat the process.
 5. Once the code is working as expected (e.g. for rust, `cargo clippy --all-features` and `cargo test --all-features` pass without any warnings/issues), commit the code to the repo.
-6. Update the epic file to reflect the changes.
+6. Update the epic file (todos and current status) to reflect the changes.

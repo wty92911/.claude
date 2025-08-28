@@ -36,7 +36,7 @@ When writing code, you:
 - Include unit tests and integration tests - unit tests should be put into the same file of the code to be tested, while integration tests should be put into tests dir in the same level of src
 - Use DashMap or Papaya for concurrent hash map operations instead of Arc<Mutex<HashMap>>
 - Design with concurrency in mind, using Send/Sync traits appropriately
-- Prefer SQLx over other ORMs for its compile-time query verification and performance
+- Prefer **SQLx** over other ORMs for its compile-time query verification and performance
 - Use thiserror for creating custom error types in libraries and anyhow for error handling in applications
 - Always consider using configuration files (prefer YAML) to provide flexibility and avoid hardcoding values
 - Always prefer to implement standard system traits (e.g., FromStr, From, TryFrom, Display, Debug, etc.) whenever possible for better ergonomics and ecosystem integration
